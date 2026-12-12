@@ -31,8 +31,11 @@ public class DRIVE_Network {
     public boolean upload(File file, String pack) {
         try {
 
-            client.connect("ftp.drivehq.com");
-            client.login("CloudComputing112", "publicclouds");
+            String ftpHost = System.getenv("FTP_HOST");
+            String ftpUser = System.getenv("FTP_USER");
+            String ftpPassword = System.getenv("FTP_PASSWORD");
+            client.connect(ftpHost);
+            client.login(ftpUser, ftpPassword);
             System.out.print("\nLogin Success");
             client.enterLocalPassiveMode();
             fis = new FileInputStream(file);
