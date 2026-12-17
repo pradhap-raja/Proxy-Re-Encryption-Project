@@ -124,16 +124,49 @@ setx FTP_PASSWORD "<your-ftp-password>"
 *Screenshots of the live application modules will be added here:*
 
 - **Home Page**  
+
  <img width="1348" height="627" alt="Screenshot 2026-12-17 112937" src="https://github.com/user-attachments/assets/2b7a02b2-d3f5-4cda-be5a-667d535f7bbd" />
 
 - **Data Owner Upload & Encryption**  
-  `[Placeholder: Add screenshot of Data Owner file upload, splitting, and TDES encryption]`
+
+<img width="1348" height="628" alt="Screenshot 2026-12-17 113002" src="https://github.com/user-attachments/assets/80266c79-f054-415d-a607-6d48945420d8" />
+
+<img width="1349" height="627" alt="Screenshot 2026-12-17 115637" src="https://github.com/user-attachments/assets/89088899-4b0a-477f-829c-22ff3992cf6d" />
+
+<img width="1346" height="632" alt="Screenshot 2026-12-17 115621" src="https://github.com/user-attachments/assets/61a23a1c-2d5e-49b1-a490-0b3b4816559b" />
 
 - **Proxy Re-Encryption Approval**  
-  `[Placeholder: Add screenshot of Trusted Authority / Proxy Re-Encryption key generation and approval]`
 
-- **Data User Download & Decryption**  
-  `[Placeholder: Add screenshot of Data User file download and decryption]`
+<img width="1346" height="632" alt="Screenshot 2026-12-17 115621" src="https://github.com/user-attachments/assets/eada2d74-f9ff-411e-b0c8-97a41abc87dc" />
+
+- **Data User Download & Decryption** 
+
+<img width="1346" height="625" alt="Screenshot 2026-12-17 120014" src="https://github.com/user-attachments/assets/227c5af8-79eb-4c86-b3d7-fd5e75773be5" />
+
+<img width="1352" height="628" alt="Screenshot 2026-12-17 120107" src="https://github.com/user-attachments/assets/9d468631-3c28-47a9-acd7-01557b9ffb51" />
+
+<img width="1349" height="634" alt="Screenshot 2026-12-17 120042" src="https://github.com/user-attachments/assets/6719deee-10d5-4221-b0b8-d4778414e1eb" />
+
+- **Trusted Authority** 
+
+<img width="1349" height="630" alt="Screenshot 2026-12-17 113045" src="https://github.com/user-attachments/assets/34a37f95-ea62-402b-abbb-4d9740070194" />
+
+<img width="1343" height="623" alt="image" src="https://github.com/user-attachments/assets/f1c42453-910a-4496-83a5-1345c6f772d7" />
+
+- **Proxy Server**
+
+<img width="1350" height="626" alt="Screenshot 2026-12-17 113133" src="https://github.com/user-attachments/assets/cfdd5d9a-84b9-4033-a4e2-65cd27ee5ee9" />
+
+<img width="1342" height="622" alt="image" src="https://github.com/user-attachments/assets/f396e3ae-bcd8-45bb-b4c9-dc0c7fdef974" />
+
+- **Cloud Service Provider**
+
+<img width="1347" height="634" alt="Screenshot 2026-12-17 113242" src="https://github.com/user-attachments/assets/a44769fd-3bcc-4cc7-b99e-dbc8752a813f" />
+
+<img width="1350" height="626" alt="Screenshot 2026-12-17 113133" src="https://github.com/user-attachments/assets/3abc71c9-119c-4334-9d63-418829e5a883" />
+
+<img width="1347" height="632" alt="Screenshot 2026-12-17 113259" src="https://github.com/user-attachments/assets/16545ac4-5ebb-443f-92b7-1001192f8e04" />
+
 
 ---
 
