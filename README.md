@@ -124,7 +124,7 @@ setx FTP_PASSWORD "<your-ftp-password>"
 *Screenshots of the live application modules will be added here:*
 
 - **Home Page**  
-  `[Placeholder: Add screenshot of the application Home Page]`
+ <img width="1348" height="627" alt="Screenshot 2026-12-17 112937" src="https://github.com/user-attachments/assets/2b7a02b2-d3f5-4cda-be5a-667d535f7bbd" />
 
 - **Data Owner Upload & Encryption**  
   `[Placeholder: Add screenshot of Data Owner file upload, splitting, and TDES encryption]`
