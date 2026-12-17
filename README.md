@@ -155,9 +155,11 @@ setx FTP_PASSWORD "<your-ftp-password>"
 
 - **Proxy Server**
 
-<img width="1350" height="626" alt="Screenshot 2026-12-17 113133" src="https://github.com/user-attachments/assets/cfdd5d9a-84b9-4033-a4e2-65cd27ee5ee9" />
+<img width="1347" height="625" alt="Screenshot 2026-12-17 113108" src="https://github.com/user-attachments/assets/b0eb8bae-a8b1-4534-b499-08b8b19b6231" />
 
-<img width="1342" height="622" alt="image" src="https://github.com/user-attachments/assets/f396e3ae-bcd8-45bb-b4c9-dc0c7fdef974" />
+<img width="1350" height="633" alt="Screenshot 2026-12-17 121202" src="https://github.com/user-attachments/assets/5c895127-fb66-4de2-b818-b79b0de9e05a" />
+
+<img width="1346" height="628" alt="Screenshot 2026-12-17 121217" src="https://github.com/user-attachments/assets/969344e1-0e51-49ed-afc5-42c3040ac455" />
 
 - **Cloud Service Provider**
 
